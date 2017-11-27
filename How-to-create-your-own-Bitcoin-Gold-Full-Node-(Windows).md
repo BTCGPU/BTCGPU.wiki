@@ -8,8 +8,9 @@ For the full and proper process, follow below. There are many ways to do this an
 
 Don&#39;t be fooled by the simple method above. It is the easiest and slowest way to get a node up and running.
 
+>
 > # TL;DR 
-> - Download the Windows setup from here (bitcoingold-0.15.0-win64-setup.exe)
+> - Download the Windows setup from [here][https://github.com/BTCGPU/BTCGPU/releases/download/0.15.0.1/bitcoingold-0.15.0-win64-setup.exe] [bitcoingold-0.15.0-win64-setup.exe](https://github.com/BTCGPU/BTCGPU/releases/download/0.15.0.1/bitcoingold-0.15.0-win64-setup.exe)
 > -	Run setup
 > -	Let it sync
 > -	Use wallet built into the software once the sync has completed (approx. 150Gb so could take a long time)
