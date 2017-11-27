@@ -75,11 +75,12 @@ Don&#39;t be afraid of the small black window aka the &#39;command prompt&#39;. 
   - bgold-cli addnode x.x.x.x:8333 add
     - Where x.x.x.x is the IP address of the node
     - For instance, here is one of the nodes I added when configuring my own node: _bgold-cli addnode 109.149.56.88:8333 add_
+    - Here is a list of all the live Bitcoin Gold nodes which you can also include in your node lists -> [https://status.bitcoingold.org/dl.php?format=cli]
 - Open another command prompt window
   - Right-click on the existing command prompt window  
 - Browse to the Bitcoin Gold Core installation folder like you did previously and then go into the daemon folder again
 - Run the following command:
-  - _bgoldd_ _-bootstrap_ -printtoconsole _-connect=x.x.x.x:8333_
+  - _bgoldd -bootstrap -printtoconsole _-connect=x.x.x.x:8333_
     - Where x.x.x.x is a bitcoin node IP address you chose above
   - This will run the Bitcoin Gold Core sync and it will sync the entire blockchain
 - This might take some time, so go and have a cup of coffee (or ten).
