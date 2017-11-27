@@ -80,7 +80,7 @@ Don&#39;t be afraid of the small black window aka the &#39;command prompt&#39;. 
   - Right-click on the existing command prompt window  
 - Browse to the Bitcoin Gold Core installation folder like you did previously and then go into the daemon folder again
 - Run the following command:
-  - _bgoldd -bootstrap -printtoconsole _-connect=x.x.x.x:8333_
+  - _bgoldd_ _-bootstrap_ _-printtoconsole_ _-connect=x.x.x.x:8333_
     - Where x.x.x.x is a bitcoin node IP address you chose above
   - This will run the Bitcoin Gold Core sync and it will sync the entire blockchain
 - This might take some time, so go and have a cup of coffee (or ten).
