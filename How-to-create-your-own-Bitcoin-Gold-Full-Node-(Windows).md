@@ -1,5 +1,3 @@
-# How to create your own Bitcoin Gold Full Node
-
 What is a full node? -&gt; [https://bitcoin.org/en/full-node](https://bitcoin.org/en/full-node)
 
 There are two main methods to get a full node up and running. You can either build from the source code or you can download the pre-compiled version and just install it.
