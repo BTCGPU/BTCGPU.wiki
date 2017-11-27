@@ -36,7 +36,7 @@ There are two main platforms available, with a third coming as soon as possible:
 
 #### Pre-compiled
 
-- Download the latest fully compiled version [here](https://github.com/BTCGPU/BTCGPU/releases/download/0.15.0.1/bitcoingold-0.15.0-win64-setup.exe)  -&gt; [bitcoingold-0.15.0-win64-setup.ex](https://github.com/BTCGPU/BTCGPU/releases/download/0.15.0.1/bitcoingold-0.15.0-win64-setup.exe) [e](https://github.com/BTCGPU/BTCGPU/releases/download/0.15.0.1/bitcoingold-0.15.0-win64-setup.exe)
+- Download the latest fully compiled version [here](https://github.com/BTCGPU/BTCGPU/releases/download/0.15.0.1/bitcoingold-0.15.0-win64-setup.exe)  -&gt; [bitcoingold-0.15.0-win64-setup.exe](https://github.com/BTCGPU/BTCGPU/releases/download/0.15.0.1/bitcoingold-0.15.0-win64-setup.exe)(https://github.com/BTCGPU/BTCGPU/releases/download/0.15.0.1/bitcoingold-0.15.0-win64-setup.exe)
 - Run the setup file and follow the instructions.
 - It will ask you where you want to install the Bitcoin Gold Core. The default location should be fine for most people. If you are not sure, just select the default location which should be -&gt; C:\Program Files\BitcoinGold. ( **Important**! This is NOT the same location as the blockchain which we will cover later in the &#39;Setup and Initial Sync&#39; section)
 
@@ -47,8 +47,6 @@ You can either clone the appropriate branch of the source code, or you can downl
 _The rest of the tutorial for this section will follow ASAP! I just wanted to get the simpler method out as quick as possible for all the less technically inclined individuals that are keen to run a full node._
 
 # Setup &amp; Initial sync
-
-//TODO: using cli only how do you initialize the blockchain location
 
 Once the setup has been completed the initialization is pretty similar for all platforms. I will focus on the Windows method and highlight any Linux specific variations you need to be aware of.
 
