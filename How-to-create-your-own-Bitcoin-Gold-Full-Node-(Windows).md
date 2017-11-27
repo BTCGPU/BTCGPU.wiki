@@ -60,7 +60,7 @@ Don&#39;t be afraid of the small black window aka the &#39;command prompt&#39;. 
 
 - Open your command prompt (aka &quot;Terminal window&quot; in Linux)
 - Run the following command (based on your platform):
-  - **Windows** : _nslookup_ _seed.bitcoinstats.com_ 
+  - _nslookup_ _seed.bitcoinstats.com_ 
 - Choose one of the IP addresses in the list
   - You can also use PingInfoView and copy and paste all the IP addresses into the application to find the IP with the fastest ping response. Download PingInfoView from [here](http://www.nirsoft.net/utils/multiple_ping_tool.html) -&gt; [http://www.nirsoft.net/utils/multiple\_ping\_tool.html](http://www.nirsoft.net/utils/multiple_ping_tool.html)
 - Browse to where you have installed the Bitcoin Gold Core application
@@ -72,7 +72,7 @@ Don&#39;t be afraid of the small black window aka the &#39;command prompt&#39;. 
     - Where x.x.x.x is the IP address of the node
     - For instance, here is one of the nodes I added when configuring my own node: _bgold-cli addnode 109.149.56.88:8333 add_
 - Open another command prompt window
-  - **Windows** : Right-click on the existing command prompt window  
+  - Right-click on the existing command prompt window  
 - Browse to the Bitcoin Gold Core installation folder like you did previously and then go into the daemon folder again
 - Run the following command:
   - _bgoldd_ _-bootstrap_ -printtoconsole _-connect=x.x.x.x:8333_
