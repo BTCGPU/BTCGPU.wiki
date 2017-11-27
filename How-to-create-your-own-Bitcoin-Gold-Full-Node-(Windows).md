@@ -1,4 +1,4 @@
-What is a full node? -&gt; [https://bitcoin.org/en/full-node](https://bitcoin.org/en/full-node)
+[What is a full node?](https://bitcoin.org/en/full-node)
 
 There are two main methods to get a full node up and running. You can either build from the source code or you can download the pre-compiled version and just install it.
 
@@ -75,7 +75,7 @@ Don&#39;t be afraid of the small black window aka the &#39;command prompt&#39;. 
   - bgold-cli addnode x.x.x.x:8333 add
     - Where x.x.x.x is the IP address of the node
     - For instance, here is one of the nodes I added when configuring my own node: _bgold-cli addnode 109.149.56.88:8333 add_
-    - Here is a list of all the live Bitcoin Gold nodes which you can also include in your node lists -> [https://status.bitcoingold.org/dl.php?format=cli]
+    - Here is a list of all the live Bitcoin Gold nodes which you can also include in your node lists -> [https://status.bitcoingold.org/dl.php?format=cli](https://status.bitcoingold.org/dl.php?format=cli)
 - Open another command prompt window
   - Right-click on the existing command prompt window  
 - Browse to the Bitcoin Gold Core installation folder like you did previously and then go into the daemon folder again
