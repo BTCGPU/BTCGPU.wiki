@@ -50,11 +50,11 @@ There are 3 methods to initialize the Bitcoin Gold Core.
 
 Firstly, run the GUI at least once to make sure you select the correct location where the blockchain will be stored. Once you run it it will prompt you whether you want to use the default location or whether you want to choose a custom location. Choose a location where you can comfortably store 200GB or more of data. Once you have done that, it will automatically find an appropriate node and start downloading the blockchain.
 
-1. Easy initialization using the GUI
+## 1. Easy initialization using the GUI
 
 If you leave the GUI open it will download the blockchain from one of the peers on the network as fast as it can. This is the slowest and safest way to do it. We don&#39;t specifically recommend this as it takes very long and there is currently a huge load on the few nodes that are currently up making it quite difficult for all nodes to download the blockchain. We recommend one of the other methods.
 
-2.Initializing (using the CLI (command line interface)
+## 2.Initializing (using the CLI (command line interface)
 
 Don&#39;t be afraid of the small black window aka the &#39;command prompt&#39;. It&#39;s simple and easy to follow. Just follow the steps one by one and you will be fine. We will first download the blockchain from a Bitcoin core node which will download everything until the block where the fork for BTG happened. From there we will download the official BTG transactions from other BTG nodes.
 
@@ -86,7 +86,7 @@ Don&#39;t be afraid of the small black window aka the &#39;command prompt&#39;. 
 - Start the Bitcoin Gold Core client using the GUI. There isn&#39;t much data left to download so this should be fine. Alternatively, you can start the application in the command prompt again
 - Let it finish downloading the last bit of data. Once it&#39;s done you are running a full Bitcoin Gold Core node while the application is running.
 
-3.Creative Initialization using a torrent of the blockchain
+## 3.Creative Initialization using a torrent of the blockchain
 
 Coming soon!
 
