@@ -87,6 +87,7 @@ std::vector<unsigned char> nSolution;
 - `testnet` / `regtest` is not changed.
 - Legacy & new addresses are convertible
 - PR: [#80](https://github.com/BTCGPU/BTCGPU/pull/80)
+- Bech32: (TBD, `btg` for `mainnet` and `tbtg` for testnet)
 
 # RPC
 
@@ -102,5 +103,5 @@ std::vector<unsigned char> nSolution;
 
 # Misc
 
-- Sign message magic: “Bitcoin Gold Sign Message:\n”
+- Sign message magic: `Bitcoin Gold Sign Message:\n`
   - PR: [#124](https://github.com/BTCGPU/BTCGPU/pull/124)
