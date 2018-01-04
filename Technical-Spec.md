@@ -1,4 +1,4 @@
-This doc is aiming to help understand the code change of Bitcoin Gold.
+This doc is aiming to help understand the internal of Bitcoin Gold.
 
 It can also provide useful information for 3rd party library / application integration.
 
