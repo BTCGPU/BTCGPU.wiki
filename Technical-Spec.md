@@ -1,0 +1,106 @@
+This doc is aiming to help understand the technical change of Bitcoin Gold.
+
+It can also provide useful information for 3rd party library / application integration.
+
+# Network
+
+- Network protocol version
+  - Change from `70015` to `70016`
+  - Come with the new block header format for Equihash and hard fork.
+- Network magic
+  - `mainnet`: `[e1 47 6d 44]`
+  - `testnet`: `[(TBD because testnet will be reset soon)]`
+- Compact block is disabled temporarily
+  - Since `v0.15.0.1`
+  - Node will not send out or respond to CMPCTBLOCK commands.
+
+# Block header
+
+The block header is compatible with Zcash by design for out-of-box miner software support.
+
+```c++
+int32_t nVersion;
+uint256 hashPrevBlock;
+uint256 hashMerkleRoot;
+uint32_t nHeight;
+uint32_t nReserved[7];  // Always be zero
+uint32_t nTime;
+uint32_t nBits;
+uint256 nNonce;
+std::vector<unsigned char> nSolution;
+```
+
+- Compared with Bitcoin
+  - Add field `nHeight`, `nReserved`, `nSolution`
+  - Extend field `nNonce` from 32 bits to 256 bits
+    - When storing pre-fork blocks, only the lower 32 bits are used
+- Compared with Zcash
+  - Utilize the first 4 bytes of Zcash's reserved field to store block height
+    - `sizeof(nHeight) + sizeof(nReserved) == sizeof(Zcash.nReserved)`
+- Hash calculation
+  - For post-fork blocks, serialize the full block header and output its double sha256 hash.
+  - For pre-fork blocks, convert to the regular 80 bytes Bitcoin block header then calculate its double sha256 hash.
+
+# Consensus
+
+- Equihash PoW change
+  - Check Equihash solution before regular SHA256d validation for post-fork blocks.
+  - PR: [#15](https://github.com/BTCGPU/BTCGPU/pull/15)
+- Difficulty adjustment algorithm
+  - A variant of to DigishieldV3
+  - Adjust per block
+  - `mainnet` & `testnet` params
+    - `nPowAveragingWindow = 30`
+    - `powLimit = 0007ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff`
+  - Code:
+[`chainparams.cpp`](https://github.com/BTCGPU/BTCGPU/blob/master/src/chainparams.cpp),
+[`pow.cpp`](https://github.com/BTCGPU/BTCGPU/blob/master/src/pow.cpp)
+
+# Hard fork
+
+- First post-fork block: `491407`
+- Premine
+  - 8000 blocks (`491407` to `499406`)
+  - Minimal difficulty (difficulty = 1, or bits = powLimit)
+- Coinbase output enforcement in premine period
+  - 4-of-6 mult-sig wallet
+  - Premine coins are time-locked
+    - 40% no time-lock
+    - 60% time-locked, will be unlocked monthly in 3 years.
+  - PR: [#162](https://github.com/BTCGPU/BTCGPU/pull/162), [#168](https://github.com/BTCGPU/BTCGPU/pull/168/files)
+
+# Replay protection
+
+- Full two-way strong SIGHASH_FORKID replay protection.
+  - ForkID = 79
+- All post-fork transactions follow BIP143 style SIGHASH.
+- Legacy signing logic is kept for pre-fork tx validation.
+- PR
+  - Implementation: [#109](https://github.com/BTCGPU/BTCGPU/pull/109)
+  - BIP143 SIGHASH: [#150](https://github.com/BTCGPU/BTCGPU/pull/150)
+
+# Unique address format
+
+- `mainnet`
+  - Version 38 for P2PKH (base58 prefix “G”)
+  - Version 23 for P2SH (base58 prefix “A”)
+- `testnet` / `regtest` is not changed.
+- Legacy & new addresses are convertible
+- PR: [#80](https://github.com/BTCGPU/BTCGPU/pull/80)
+
+# RPC
+
+(To be done)
+
+- Json RPC
+  - getblocktemplate
+  - getblockheader
+  - getblock
+  - submitblock
+  - getblocksubsidy
+- REST
+
+# Misc
+
+- Sign message magic: “Bitcoin Gold Sign Message:\n”
+  - PR: [#124](https://github.com/BTCGPU/BTCGPU/pull/124)
