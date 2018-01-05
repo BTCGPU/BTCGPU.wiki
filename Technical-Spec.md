@@ -10,6 +10,9 @@ It can also provide useful information for 3rd party library / application integ
 - Network magic
   - `mainnet`: `[e1 47 6d 44]`
   - `testnet`: `[(TBD because testnet will be reset soon)]`
+- Default p2p port
+  - `mainnet`: 8338
+  - `testnet`: 18338
 - Compact block is disabled temporarily
   - Since `v0.15.0.1`
   - Node will not send out or respond to CMPCTBLOCK commands.
