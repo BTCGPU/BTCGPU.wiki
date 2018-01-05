@@ -82,6 +82,8 @@ std::vector<unsigned char> nSolution;
   - Implementation: [#109](https://github.com/BTCGPU/BTCGPU/pull/109)
   - BIP143 SIGHASH: [#150](https://github.com/BTCGPU/BTCGPU/pull/150)
 
+(A full introduction of transaction signing will be added soon.)
+
 # Unique address format
 
 - `mainnet`
