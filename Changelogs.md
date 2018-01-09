@@ -4,7 +4,7 @@
   - Added support for ARM64 servers
   - Added support for macOS
   - Added support for Raspberry-Pi
-- Renamed config file from bitcoin.conf to bitcoingold.conf (if there is no bitcoingold.conf, legacy bitcoin.conf will be renamed to bitcoingold.conf)
+- Renamed config file from `bitcoin.conf` to `bitcoingold.conf` (if there is no `bitcoingold.conf`, legacy `bitcoin.conf` will be renamed to `bitcoingold.conf`)
 - UI improvements
 - Replaced Bitcoin icon on all platforms
 - Better build script & code cleanup
