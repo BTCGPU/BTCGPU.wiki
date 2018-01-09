@@ -1,4 +1,4 @@
-# v0.15.0.2
+# [v0.15.0.2](https://github.com/BTCGPU/BTCGPU/releases/tag/v0.15.0.2)
 
 - Built with Gitian deterministic build system for release security
   - Added support for ARM64 servers
