@@ -92,7 +92,10 @@ std::vector<unsigned char> nSolution;
 - `testnet` / `regtest` is not changed.
 - Legacy & new addresses are convertible
 - PR: [#80](https://github.com/BTCGPU/BTCGPU/pull/80)
-- Bech32: (TBD, `btg` for `mainnet` and `tbtg` for testnet)
+- Bech32:
+  - `btg` for `mainnet`
+  - `tbtg` for `testnet`
+  - Definition: [slip-0173](https://github.com/satoshilabs/slips/blob/master/slip-0173.md)
 
 # RPC
 
@@ -108,5 +111,9 @@ std::vector<unsigned char> nSolution;
 
 # Misc
 
+- BIP44 HD wallet coin type
+  - Index: 156
+  - Hex: 0x8000009c
+  - Definition: [slip-0044](https://github.com/satoshilabs/slips/blob/master/slip-0044.md)
 - Sign message magic: `Bitcoin Gold Sign Message:\n`
   - PR: [#124](https://github.com/BTCGPU/BTCGPU/pull/124)
