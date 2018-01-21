@@ -29,8 +29,8 @@ There are two main platforms available, with a third coming as soon as possible:
   - Source and binaries available here -&gt; [https://github.com/BTCGPU/BTCGPU/releases](https://github.com/BTCGPU/BTCGPU/releases)
   - Tutorial coming soon!
 - Mac OS
-  - Source and binaries coming soon!
-  - Tutorial will be compiled once the source and binaries become available
+  - Source and binaries available here -&gt; [https://github.com/BTCGPU/BTCGPU/releases](https://github.com/BTCGPU/BTCGPU/releases)
+  - Tutorial coming soon!
 
 ### Windows
 
