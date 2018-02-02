@@ -1,4 +1,3 @@
-# Replaced Windows Wallet Problem Analysis (Nov 26th)
 
 ## Abstract
 
