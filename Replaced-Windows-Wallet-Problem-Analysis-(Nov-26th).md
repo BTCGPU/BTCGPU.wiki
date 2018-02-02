@@ -113,3 +113,5 @@ corresponding balance in the Bitcoin Gold blockchain with a modern computer.
 
 (TBD: An official blog post will be published soon to explain our considerations of how to
 protect the users from the beginning of the accident.)
+
+The original blog post: https://bitcoingold.org/vulnerable-wallets/
