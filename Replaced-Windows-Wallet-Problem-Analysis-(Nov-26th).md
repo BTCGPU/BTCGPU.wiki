@@ -8,8 +8,9 @@ weakened, which potentially allows the attacker to reconstruct the privkeys gene
 vulnerable wallet indirectly. Bitcoin Gold team have taken actions to protect all the wallets in
 danger as soon as we figured out the technical details.
 
-As more than 70% of the coins have been refund to the owners, it's time to share the technical
-details to the community.
+As more than 70% of the coins have been refund to the owners, and all the the affected addresses 
+have lost activity since our actions, we believe these wallets are not used any more. So it's time
+to share the technical details to the community.
 
 ## The problem
 
