@@ -58,7 +58,7 @@ random numbers. Instead, the 32 bytes entroypy has been relaced by:
 
     sha256([4 bytes: timestamp (in sec)] + [1 byte: randome number] + [27 bytes: constants])
 
-![decompiled code](decompile.jpg)
+![decompiled code](https://user-images.githubusercontent.com/1343470/35735494-f81dafa2-085f-11e8-83f1-60c2be6b020e.jpg)
 
 The safety of the privetkey relies on the truth that there are nearly 2^256 possible private keys
 in total. In order to crack a wallet, the attacker has to try all of them in theory, which will
