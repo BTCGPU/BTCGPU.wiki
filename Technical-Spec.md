@@ -117,3 +117,4 @@ std::vector<unsigned char> nSolution;
   - Definition: [slip-0044](https://github.com/satoshilabs/slips/blob/master/slip-0044.md)
 - Sign message magic: `Bitcoin Gold Sign Message:\n`
   - PR: [#124](https://github.com/BTCGPU/BTCGPU/pull/124)
+- Stratum: discussion at [#37](https://github.com/BTCGPU/BTCGPU/issues/37)
