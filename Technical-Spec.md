@@ -9,7 +9,7 @@ It can also provide useful information for 3rd party library / application integ
   - Come with the new block header format for Equihash and hard fork.
 - Network magic
   - `mainnet`: `[e1 47 6d 44]`
-  - `testnet`: `[(TBD because testnet will be reset soon)]`
+  - `testnet`: `[e2 48 6e 45]`
 - Default p2p port
   - `mainnet`: 8338
   - `testnet`: 18338
@@ -50,11 +50,18 @@ std::vector<unsigned char> nSolution;
   - Check Equihash solution before regular SHA256d validation for post-fork blocks.
   - PR: [#15](https://github.com/BTCGPU/BTCGPU/pull/15)
 - Difficulty adjustment algorithm
-  - A variant of to DigishieldV3
+  - A variant of to DigiShieldV3
   - Adjust per block
-  - `mainnet` & `testnet` params
-    - `nPowAveragingWindow = 30`
-    - `powLimit = 0007ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff`
+  - Details (`mainnet` & `testnet`)
+    - Prefork: same as Bitcoin
+    - Post fork / Premine:
+      - `nPowAveragingWindow = 30`
+      - `powLimit = 0007ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff`
+      - See also "Hard fork - Premine"
+    - DigiShieldV3 warm-up period:
+      - 30 blocks
+      - `target = 0000000fffffffffffffffffffffffffffffffffffffffffffffffffffffffff`
+    - Postfork: Begin to dynamically adjust target
   - Code:
 [`chainparams.cpp`](https://github.com/BTCGPU/BTCGPU/blob/master/src/chainparams.cpp),
 [`pow.cpp`](https://github.com/BTCGPU/BTCGPU/blob/master/src/pow.cpp)
@@ -67,7 +74,7 @@ std::vector<unsigned char> nSolution;
   - Minimal difficulty (difficulty = 1, or bits = powLimit)
 - Coinbase output enforcement in premine period
   - 4-of-6 mult-sig wallet
-  - Premine coins are time-locked
+  - Premined coins are time-locked
     - 40% no time-lock
     - 60% time-locked, will be unlocked monthly in 3 years.
   - PR: [#162](https://github.com/BTCGPU/BTCGPU/pull/162), [#168](https://github.com/BTCGPU/BTCGPU/pull/168/files)
