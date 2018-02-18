@@ -16,6 +16,19 @@ It can also provide useful information for 3rd party library / application integ
 - Compact block is disabled temporarily
   - Since `v0.15.0.1`
   - Node will not send out or respond to CMPCTBLOCK commands.
+- DNS Seed
+  - `mainnet`:
+    - dnsseed.bitcoingold.org
+    - dnsseed.btcgpu.org
+    - eu-dnsseed.bitcoingold-official.org
+  - `testnet`:
+    - test-dnsseed.bitcoingold.org
+    - test-dnsseed.btcgpu.org
+    - eu-test-dnsseed.bitcoingold-official.org
+
+Clients MUST adopt the network protocol version, magic and default p2p port. Compact block is OPTIONAL as it's not currently supported by Core client yet. Clients MAY adopt the DNS Seed of Bitcoin Gold in order to find the seed nodes of the P2P network.
+
+Clients in the P2P network are supposed to follow protocol version `70016` (or newer in the future). A client MAY refuse to connect to a peer with older protocol version for simplicity. However, a client SHOULD accept lower protocol version if it's needed to allow simple clients like crawlers.
 
 # Block header
 
@@ -44,10 +57,14 @@ std::vector<unsigned char> nSolution;
   - For post-fork blocks, serialize the full block header and output its double sha256 hash.
   - For pre-fork blocks, convert to the regular 80 bytes Bitcoin block header then calculate its double sha256 hash.
 
+Clients MUST adopt the new block header format. Besides the existing block validation rules of Bitcoin, clients MUST validate the Equihash solution and the block height (in `nHeight`) for post-fork blocks.
+
+Clients MUST calculate the hash of the block differently for pre-fork and post-fork blocks. However, the block serialization/de-serialization logic falls back to Bitcoin's when talking to a legacy peer (protocol version lower than `70016`) if the client supports legacy peers.
+
 # Consensus
 
 - Equihash PoW change
-  - Check Equihash solution before regular SHA256d validation for post-fork blocks.
+  - Check Equihash solution before the regular double-SHA256 validation for post-fork blocks.
   - PR: [#15](https://github.com/BTCGPU/BTCGPU/pull/15)
 - Difficulty adjustment algorithm
   - A variant of to DigiShieldV3
