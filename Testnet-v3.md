@@ -60,6 +60,6 @@ Soft forks SegWit and CSV are expected to be activated a few weeks later, which 
 
 * Testnet faucet: http://test-faucet.bitcoingold.org/
 * Blockchain Explorer & Insight API: https://testnet-explorer.bitcoingold.org
-* Mining pool: https://testnet.pool.gold:8080
+* Mining pool: http://testnet.pool.gold:8080
 * Paper wallet: coming soon...
 * SPV wallet: coming soon...
