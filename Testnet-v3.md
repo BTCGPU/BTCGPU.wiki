@@ -28,11 +28,13 @@ However people still have the demand of testnet for development and testing. So 
 
 # How to join testnet?
 
+Yes, you need to **compile the client** by yourself.
+
 We generally don’t provide precompiled binaries for testnet launch, so you will need to build your own client.
 
-Download the master branch of Bitcoin Gold GitHub repository. Then compile the core wallet from the source. The build documents can be found at docs/build_*.md. You will want to build the client on the host OS except Windows (Windows binaries must be cross-compiled under Ubuntu).
+Download the master branch of Bitcoin Gold GitHub repository. Then compile the core wallet from the source. The build documents can be found at `docs/build_*.md`. You will want to build the client on the host OS except Windows (Windows binaries must be cross-compiled under Ubuntu).
 
-After successfully building the client, you will be able to find the executable binaries (bgoldd for Unix/macOS and bgoldd.exe for Windows). Run the testnet by adding “-testnet=1” in the command line flag or “testnet=1” in bitcoingold.conf. The client should be able to bootstrap by itself.
+After successfully building the client, you will be able to find the executable binaries (`bgoldd` for Unix/macOS and `bgoldd.exe` for Windows). Run the testnet by adding `-testnet=1` in the command line flag or `testnet=1` in `bitcoingold.conf`. The client should be able to bootstrap by itself.
 
 # How to upgrade from testnet v2?
 
@@ -44,14 +46,15 @@ Testnet v3 is a completely new blockchain with its own p2p network. The old clie
 
 # Why switch to Zawy’s LWMA?
 
-Because it’s more resistant to large swings in hashpower. This keeps the block find rate more consistent in the face of natural swings, and also means it’s harder for big miners to attempt to manipulate the system. (Advantages of new DAA here… Read more) Overall, Zawy’s LWMA is more fair for honest miners.
+Because it’s more resistant to large swings in hashpower. This keeps the block find rate more consistent in the face of natural swings, and also means it’s harder for big miners to attempt to manipulate the system. ([Read more](https://github.com/zawy12/difficulty-algorithms/issues/3)) Overall, Zawy’s LWMA is more fair for honest miners.
 
 # Caveat
 
 Soft forks SegWit and CSV are expected to be activated a few weeks later, which is after BIP9 takes effect. Timeline for the deployment process:
-Start signaling: block 2016
-Locked-in: block 4032
-Activated: block 6048
+
+* Start signaling: block 2016
+* Locked-in: block 4032
+* Activated: block 6048
 
 # Resources
 
