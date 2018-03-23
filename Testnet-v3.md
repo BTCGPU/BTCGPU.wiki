@@ -1,16 +1,16 @@
 # Highlights
 
-* Drop the old bitcoin testnet blockchain and start from a brand new genesis block. This will save 12G disk space!
-* Switch to state-of-the-art difficulty adjustment algorithm, Zawy’s LWMA, making the next generation BTG blockchain even more stable.
-* Full infrastructure: world wide full node deployment, pool, faucet, network monitor, SPV wallet (coming soon).
+* Dropped the old bitcoin testnet blockchain and started from a brand new genesis block, saving 12G disk space!
+* Switch to a state-of-the-art difficulty adjustment algorithm, Zawy’s LWMA, making our next-generation BTG blockchain even more stable.
+* Full infrastructure: worldwide full node deployment, pool, faucet, network monitor, SPV wallet (coming soon).
 
-# Why testnet reset?
+# Why a testnet reset?
 
-There used to be a BTG testnet before the mainnet launch. It helped developers and service providers to integrate BTG and experiment their products a lot.
+There used to be a BTG testnet before the mainnet launch. It helped developers and service providers to integrate BTG and experiment with their products a great deal.
 
-Shortly after the mainnet launch, all the user has switched to mainnet. Pools also dropped their testnet support. Nobody was using testnet anymore because it had a large blockchain (12G) and also some known bugs.
+Shortly after the mainnet launch, all users switched to the mainnet. Pools also dropped their testnet support. Nobody was using testnet anymore because it had a large blockchain (12G) and also some known bugs.
 
-However people still have the demand of testnet for development and testing. So we decided to reset the testnet, and make some accumulated improvements at the same time.
+However, people still need a testnet for development and testing. We decided to reset the testnet, dedicate some resources to keeping it up and running, and made some accumulated improvements at the same time.
 
 # Technical details
 
@@ -24,13 +24,13 @@ However people still have the demand of testnet for development and testing. So 
 * Network magic: E2486E45
 * Default p2p port: 18338
 * Default rpc port: 18332
-* Zawy’s Lwma DAA: [details here](https://github.com/zawy12/difficulty-algorithms/issues/3)
+* Zawy’s LWMA DAA: [details here](https://github.com/zawy12/difficulty-algorithms/issues/3)
 
-# How to join testnet?
+# How do I join the testnet?
 
 Yes, you need to **compile the client** by yourself.
 
-We generally don’t provide precompiled binaries for testnet launch, so you will need to build your own client.
+We generally don’t provide precompiled binaries for testnet launches, so you will need to build your own client.
 
 Download the master branch of Bitcoin Gold GitHub repository. Then compile the core wallet from the source. The build documents can be found at `docs/build_*.md`. You will want to build the client on the host OS except Windows (Windows binaries must be cross-compiled under Ubuntu).
 
@@ -39,7 +39,7 @@ After successfully building the client, you will be able to find the executable 
 # How to upgrade from testnet v2?
 
 1. Delete the testnet v2 blockchain database and BTG core client.
-2. Follow “How to join testnet” section to compile the new client
+2. Follow “How to join testnet” section to compile the new client.
 3. Run the new client to join testnet v3.
 
 Testnet v3 is a completely new blockchain with its own p2p network. The old clients (including 0.15.0.1 and 0.15.0.2) will not be able to join testnet v3.
@@ -50,7 +50,7 @@ Because it’s more resistant to large swings in hashpower. This keeps the block
 
 # Caveat
 
-Soft forks SegWit and CSV are expected to be activated a few weeks later, which is after BIP9 takes effect. Timeline for the deployment process:
+Soft forks SegWit and CSV will be active on the testnet a few weeks after testnet launch, which is after BIP9 takes effect. Timeline for activation:
 
 * Start signaling: block 2016
 * Locked-in: block 4032
