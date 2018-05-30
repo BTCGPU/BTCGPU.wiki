@@ -86,12 +86,12 @@ Clients MUST calculate the hash of the block differently for pre-fork and post-f
 # Hard fork
 
 - First post-fork block: `491407`
-- Premine
+- Endowment
   - 8000 blocks (`491407` to `499406`)
   - Minimal difficulty (difficulty = 1, or bits = powLimit)
 - Coinbase output enforcement in premine period
   - 4-of-6 mult-sig wallet
-  - Premined coins are time-locked
+  - Endowment coins are time-locked
     - 40% no time-lock
     - 60% time-locked, will be unlocked monthly in 3 years.
   - PR: [#162](https://github.com/BTCGPU/BTCGPU/pull/162), [#168](https://github.com/BTCGPU/BTCGPU/pull/168/files)
