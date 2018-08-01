@@ -2,6 +2,23 @@ This doc is aiming to help understand the internal of Bitcoin Gold.
 
 It can also provide useful information for 3rd party library / application integration.
 
+# Update 2018-08-01: PoW hardfork upgrade
+
+Reference: https://github.com/BTCGPU/BTCGPU/issues/331
+
+Changes:
+
+- Fork height: 536200 (accomplished via successful hardfork on July 3rd, 2018, at 9:59:26 PM UTC)
+- Switch to Equihash-BTG
+  - N,K: 144,5 #315
+  - Personalization string: BgoldPoW #326
+  - Solution size: 100 bytes
+  - Typical memory usage for mining: ~2.5G per thread
+- Difficulty adjustment: #330
+  - At the fork height, the difficulty will be reduced to 1/100th
+  - Subsequent per-block Difficulty adjustments will be made via the LWMA difficulty adjustment algorithm.
+
+
 # Network
 
 - Network protocol version
@@ -66,8 +83,10 @@ Clients MUST calculate the hash of the block differently for pre-fork and post-f
 - Equihash PoW change
   - Check Equihash solution before the regular double-SHA256 validation for post-fork blocks.
   - PR: [#15](https://github.com/BTCGPU/BTCGPU/pull/15)
+  - After July 2018 hardfork: Equihash-BTG (144,5) with personalization string is used #315, #326
 - Difficulty adjustment algorithm
-  - A variant of to DigiShieldV3
+  - After July 2018 hardfork: Zawy's LWMA.
+  - Before: A variant of to DigiShieldV3
   - Adjust per block
   - Details (`mainnet` & `testnet`)
     - Prefork: same as Bitcoin
@@ -79,6 +98,12 @@ Clients MUST calculate the hash of the block differently for pre-fork and post-f
       - 30 blocks
       - `target = 0000000fffffffffffffffffffffffffffffffffffffffffffffffffffffffff`
     - Postfork: Begin to dynamically adjust target
+    - July 2018 hardfork:
+      - LWMA #330
+      - Averaging window = 45
+    - Warm-up period:
+      - 45 blocks
+      - target = 0.01 * target_last_block
   - Code:
 [`chainparams.cpp`](https://github.com/BTCGPU/BTCGPU/blob/master/src/chainparams.cpp),
 [`pow.cpp`](https://github.com/BTCGPU/BTCGPU/blob/master/src/pow.cpp)
@@ -135,7 +160,7 @@ Clients MUST calculate the hash of the block differently for pre-fork and post-f
 
 # Misc
 
-- BIP44 HD wallet coin type
+- BIP44/49 HD wallet coin type
   - Index: 156
   - Hex: 0x8000009c
   - Definition: [slip-0044](https://github.com/satoshilabs/slips/blob/master/slip-0044.md)
