@@ -164,7 +164,7 @@ Clients MUST calculate the hash of the block differently for pre-fork and post-f
   - Index: 156
   - Hex: 0x8000009c
   - Definition: [slip-0044](https://github.com/satoshilabs/slips/blob/master/slip-0044.md)
-- Sign message magic: `Bitcoin Gold Sign Message:\n`
+- strMessageMagic: `Bitcoin Gold Signed Message:\n`
   - PR: [#124](https://github.com/BTCGPU/BTCGPU/pull/124)
 - URI prefix: `bitcoingold:`
 - Stratum: discussion at [#37](https://github.com/BTCGPU/BTCGPU/issues/37)
