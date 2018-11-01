@@ -30,6 +30,9 @@ Changes:
 - Default p2p port
   - `mainnet`: 8338
   - `testnet`: 18338
+- Default RPC port
+  - `mainnet`: 8332
+  - `testnet`: 18332
 - Compact block is disabled temporarily
   - Since `v0.15.0.1`
   - Node will not send out or respond to CMPCTBLOCK commands.
