@@ -61,6 +61,6 @@ Soft forks SegWit and CSV will be active on the testnet a few weeks after testne
 * Testnet faucet: http://test-faucet.bitcoingold.org/
 * Blockchain Explorer & Insight API: https://test-explorer.bitcoingold.org
 * Insight API docs: https://github.com/BTCGPU/insight-api#api-http-endpoints
-* Mining pool: http://testnet.pool.gold:8080
-* Paper wallet: coming soon...
-* SPV wallet: coming soon...
+* Mining pool: http://pool.gold/getstarted/tbtg
+* Paper wallet (switch to testnet in Setting page): http://h4x3rotab.github.io/coinbin/index.html#settings
+* SPV wallet: ElectrumG with “-testnet=1” flag
