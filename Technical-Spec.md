@@ -149,6 +149,18 @@ Clients MUST calculate the hash of the block differently for pre-fork and post-f
   - `tbtg` for `testnet`
   - Definition: [slip-0173](https://github.com/satoshilabs/slips/blob/master/slip-0173.md)
 
+## Python conversion example
+
+```
+import base58
+# btc_addr = '1FpDNrU4dHCDnphJzPMYnGrrmWJHQXrYbM'
+version_map = {b'\x00': b'\x26', b'\x05': b'\x17'}
+btc_data = base58.b58decode_check(btc_addr)
+btg_data = version_map[btc_data[0:1]] + btc_data[1:]
+btg_addr = base58.b58encode_check(btg_data)
+# assert btg_addr == 'GYf8nyo1c8oWsHzbvL1fD3Ckgg68UzBi5J'
+```
+
 # RPC
 
 (To be done)
