@@ -39,11 +39,11 @@ Changes:
 - DNS Seed
   - `mainnet`:
     - dnsseed.bitcoingold.org
-    - dnsseed.btcgpu.org
+    - dnsseed.bitcoingold.dev
     - eu-dnsseed.bitcoingold-official.org
   - `testnet`:
     - test-dnsseed.bitcoingold.org
-    - test-dnsseed.btcgpu.org
+    - test-dnsseed.bitcoingold.dev
     - eu-test-dnsseed.bitcoingold-official.org
 
 Clients MUST adopt the network protocol version, magic and default p2p port. Compact block is OPTIONAL as it's not currently supported by Core client yet. Clients MAY adopt the DNS Seed of Bitcoin Gold in order to find the seed nodes of the P2P network.
