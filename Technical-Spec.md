@@ -1,4 +1,4 @@
-This doc is aiming to help understand the internal of Bitcoin Gold.
+This doc aims to help developers understand the internals of BTG (Bitcoin Gold).
 
 It can also provide useful information for 3rd party library / application integration.
 
@@ -93,16 +93,16 @@ Clients MUST calculate the hash of the block differently for pre-fork and post-f
   - Adjust per block
   - Details (`mainnet` & `testnet`)
     - Prefork: same as Bitcoin
-    - Post fork / Premine:
+    - Post fork / Endowment Premine (`491407` to `499406`):
       - `nPowAveragingWindow = 30`
       - `powLimit = 0007ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff`
       - See also "Hard fork - Premine"
     - DigiShieldV3 warm-up period:
       - 30 blocks
       - `target = 0000000fffffffffffffffffffffffffffffffffffffffffffffffffffffffff`
-    - Postfork: Begin to dynamically adjust target
-    - July 2018 hardfork:
-      - LWMA #330
+    - Postfork (`499407`): Begin to dynamically adjust target
+    - July 2018 hardfork, `536200`:
+      - Change DAA to LWMA #330
       - Averaging window = 45
     - Warm-up period:
       - 45 blocks
