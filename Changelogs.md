@@ -1,3 +1,7 @@
+# [v0.17.1rc1](https://github.com/BTCGPU/BTCGPU/releases/tag/v0.17.1rc1)
+
+[Full release notes](https://github.com/BTCGPU/BTCGPU/wiki/Release-Notes-v0.17.1)
+
 # [v0.15.0.2](https://github.com/BTCGPU/BTCGPU/releases/tag/v0.15.0.2)
 
 - Built with Gitian deterministic build system for release security
