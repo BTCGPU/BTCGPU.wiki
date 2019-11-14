@@ -33,9 +33,9 @@ Changes:
 - Default RPC port
   - `mainnet`: 8332
   - `testnet`: 18332
-- Compact block is disabled temporarily
-  - Since `v0.15.0.1`
-  - Node will not send out or respond to CMPCTBLOCK commands.
+- Compact block
+  - Enabled since `v0.17.1`
+  - Since `v0.15.0.1`, the node will not send out or respond to CMPCTBLOCK commands.
 - DNS Seed
   - `mainnet`:
     - dnsseed.bitcoingold.org
@@ -175,10 +175,11 @@ btg_addr = base58.b58encode_check(btg_data)
 
 # Misc
 
-- BIP44/49 HD wallet coin type
+- BIP44/49/84 HD wallet coin type
   - Index: 156
   - Hex: 0x8000009c
   - Definition: [slip-0044](https://github.com/satoshilabs/slips/blob/master/slip-0044.md)
+  - Prefer P2WPKH (`/84'/156'/0'/0/0`)
 - strMessageMagic: `Bitcoin Gold Signed Message:\n`
   - PR: [#124](https://github.com/BTCGPU/BTCGPU/pull/124)
 - URI prefix: `bitcoingold:`
