@@ -316,7 +316,7 @@ Thanks to [@tolak](https://github.com/tolak) for the contribution!
 
 Install dirmngr with command `apt install dirmngr`
 
-### Error: misinng script / RuntimeError
+### Error: missing script / RuntimeError
 
 > No such script: /usr/share/debootstrap/scripts/bionic
 > bin/gbuild:23:in `system!': failed to run make-clean-vm --suite bionic --arch amd64 (RuntimeError)
