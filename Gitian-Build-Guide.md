@@ -9,6 +9,8 @@
 
 ## Set up PGP identity (first time)
 
+<details><summary>Expand</summary>
+
 This step is only needed if you want to help Gitian build and sign the build result.
 
 In this section we will create a new PGP identity for you. Please keep your private keys safely for
@@ -56,8 +58,11 @@ This simplified guide is based on Ubuntu's [GnuPrivacyGuardHowto](https://help.u
    to include "0x" as a prefix in the search box.
 
 5. Make a Pull Request to BTG's repo with your PGP key id added to [the Gitian Keys file](https://github.com/BTCGPU/BTCGPU/blob/master/contrib/gitian-keys/keys.txt)
+</details>
 
 ## Prepare Gitian workspace (first time)
+
+<details><summary>Expand</summary>
 
 This step is a simplified version of [BTG Release Process](https://github.com/BTCGPU/BTCGPU/blob/master/doc/release-process.md). If you follow this guide, the basic setup should be:
 
@@ -146,6 +151,8 @@ This step is a simplified version of [BTG Release Process](https://github.com/BT
     sha256sum MacOSX10.11.sdk.tar.gz
     # Should match: bec9d089ebf2e2dd59b1a811a38ec78ebd5da18cbbcd6ab39d1e59f64ac5033f
     ```
+
+</details>
 
 ## Prepare Gitian workspace (update only)
 
