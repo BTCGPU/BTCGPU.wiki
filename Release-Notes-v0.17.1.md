@@ -7,7 +7,7 @@ Signed binaries and source code available from:
 
     <https://github.com/BTCGPU/BTCGPU/releases/tag/v0.17.1rc1>
 
-This is a new major version release, including new features, various bugfixes and performance improvements, as well as updated translations.
+This is a new major version release, including new features, various bugfixes and performance improvements, as well as updated translations. It is based on Bitcoin Core 0.17.1. <https://github.com/bitcoin/bitcoin/releases/tag/v0.17.1>
 
 Please report bugs using the issue tracker at GitHub:
 
