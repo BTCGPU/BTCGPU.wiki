@@ -305,3 +305,27 @@ Try to set the gpg program for git manually:
 ```sh
 git config --global gpg.program gpg
 ```
+
+## Troubleshooting on Debian
+
+Thanks to [@tolak](https://github.com/tolak) for the contribution!
+
+### Error: missing dirmngr
+
+> failed to start the dirmngr
+
+Install dirmngr with command `apt install dirmngr`
+
+### Error: misinng script / RuntimeError
+
+> No such script: /usr/share/debootstrap/scripts/bionic
+> bin/gbuild:23:in `system!': failed to run make-clean-vm --suite bionic --arch amd64 (RuntimeError)
+
+Both two errors above can be solved by this way. Make sure lxc was installed (you may need to download lxc source code and compile by yourself) and "lxc-exectue --version" >= 2.1.1
+
+### Error: Gitian failed to find gateway addresses
+
+> gitian: start.c: lxc_spawn: 1637 Failed to find gateway addresses
+
+Follow this link to config lxc: https://github.com/bitcoin-core/docs/blob/master/gitian-building/gitian-building-setup-gitian-debian.md#setting-up-debian-for-gitian-building
+
