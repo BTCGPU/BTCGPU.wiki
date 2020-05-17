@@ -1,6 +1,4 @@
-Release Candidate
-=================
-BTG / Bitcoin Gold Core version 0.17.1rc1
+BTG / Bitcoin Gold Core version 0.17.1
 =========================================
 
 Signed binaries and source code available from:
