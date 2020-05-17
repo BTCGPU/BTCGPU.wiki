@@ -1,4 +1,4 @@
-# [v0.17.1rc1](https://github.com/BTCGPU/BTCGPU/releases/tag/v0.17.1rc1)
+# [v0.17.1](https://github.com/BTCGPU/BTCGPU/releases/tag/v0.17.1)
 
 [Full release notes](https://github.com/BTCGPU/BTCGPU/wiki/Release-Notes-v0.17.1)
 
