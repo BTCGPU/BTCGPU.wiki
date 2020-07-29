@@ -126,13 +126,13 @@ This step is a simplified version of [BTG Release Process](https://github.com/BT
 4. Set up Gitian with default config
 
     ```sh
-    ./BTCGPU/contrib/gitian-build.py -S <pgp signer> 0.17.1
+    ./BTCGPU/contrib/gitian-build.py -S <pgp signer> 0.17.3
     ```
 
    - `-S`: Tell the script to setup Gitian
    - `<pgp signer>`: The PGP key to use when sign the build (e.g. `h4x3rotab` or
      `E995133B7EFCE689`). Not used but still needed when setting up Gitian. 
-   - `0.17.1`: The version to build. Not used but still needed in this case.
+   - `0.17.3`: The version to build. Not used but still needed in this case.
    - After a successful execution, you need to reboot to continue.
 
 5. Download the macOS SDK and put it into `./gitian-builder/inputs`
@@ -184,7 +184,7 @@ pass. In short, usually you need to participate different passes according to yo
 ### I. Build binaries without code-sign
 
 ```sh
-./BTCGPU/contrib/gitian-build.py -u "$HOME/BTCGPU" -b -o lwm -j 16 -m 8096 <pgp signer> 0.17.1
+./BTCGPU/contrib/gitian-build.py -u "$HOME/BTCGPU" -b -o lwm -j 16 -m 8096 <pgp signer> 0.17.3
 ```
 
 - `-b`: run gitian-build
@@ -205,7 +205,7 @@ official repo. You can check the commit of your receipts with `git log`:
 ```sh
 # In ./gitian.sigs
 git log
-# The latest commit should look like "Add 0.17.1 unsigned sigs for h4x3rotab"
+# The latest commit should look like "Add 0.17.3 unsigned sigs for h4x3rotab"
 ```
 
 When confirmed, push the receipts to your own fork of `gitian.sigs` repo:
@@ -240,7 +240,7 @@ Please omit this step because it is done by release engineers.
 ### III. Assemble code-signed binaries
 
 ```sh
-./BTCGPU/contrib/gitian-build.py -u "$HOME/BTCGPU" -s -o lwm -j 16 -m 8096 <pgp signer> 0.17.1
+./BTCGPU/contrib/gitian-build.py -u "$HOME/BTCGPU" -s -o lwm -j 16 -m 8096 <pgp signer> 0.17.3
 ```
 
 This pass is relatively fast. You will also need to sign the build receipts with your pgp key. When
@@ -249,28 +249,28 @@ final binary and the macOS DMG file with code signature inside `bitcoin-binary` 
 follows:
 
 ```shell
-~/gitian.sigs$ ls -lh ~/bitcoin-binaries/0.17.1/
+~/gitian.sigs$ ls -lh ~/bitcoin-binaries/0.17.3/
 total 1.3G
--rw-rw-r-- 1 ubuntu ubuntu 157M May  5 03:11 bitcoin-gold-0.17.1-aarch64-linux-gnu-debug.tar.gz
--rw-rw-r-- 1 ubuntu ubuntu  27M May  5 03:09 bitcoin-gold-0.17.1-aarch64-linux-gnu.tar.gz
--rw-rw-r-- 1 ubuntu ubuntu 156M May  5 03:06 bitcoin-gold-0.17.1-arm-linux-gnueabihf-debug.tar.gz
--rw-rw-r-- 1 ubuntu ubuntu  24M May  5 03:05 bitcoin-gold-0.17.1-arm-linux-gnueabihf.tar.gz
--rw-rw-r-- 1 ubuntu ubuntu  13M May  6 03:45 bitcoin-gold-0.17.1-osx.dmg
--rw-rw-r-- 1 ubuntu ubuntu 156M May  5 02:56 bitcoin-gold-0.17.1-i686-pc-linux-gnu-debug.tar.gz
--rw-rw-r-- 1 ubuntu ubuntu  30M May  5 02:55 bitcoin-gold-0.17.1-i686-pc-linux-gnu.tar.gz
--rw-rw-r-- 1 ubuntu ubuntu  21M May  5 05:10 bitcoin-gold-0.17.1-osx64.tar.gz
--rw-rw-r-- 1 ubuntu ubuntu  13M May  5 05:10 bitcoin-gold-0.17.1-osx-unsigned.dmg
--rw-rw-r-- 1 ubuntu ubuntu 6.0M May  5 02:52 bitcoin-gold-0.17.1.tar.gz
--rw-rw-r-- 1 ubuntu ubuntu 184M May  5 04:46 bitcoin-gold-0.17.1-win32-debug.zip
--rw-rw-r-- 1 ubuntu ubuntu  15M May  6 03:45 bitcoin-gold-0.17.1-win32-setup.exe
--rw-rw-r-- 1 ubuntu ubuntu  15M May  5 04:45 bitcoin-gold-0.17.1-win32-setup-unsigned.exe
--rw-rw-r-- 1 ubuntu ubuntu  27M May  5 04:45 bitcoin-gold-0.17.1-win32.zip
--rw-rw-r-- 1 ubuntu ubuntu 189M May  5 04:52 bitcoin-gold-0.17.1-win64-debug.zip
--rw-rw-r-- 1 ubuntu ubuntu  15M May  6 03:45 bitcoin-gold-0.17.1-win64-setup.exe
--rw-rw-r-- 1 ubuntu ubuntu  15M May  5 04:51 bitcoin-gold-0.17.1-win64-setup-unsigned.exe
--rw-rw-r-- 1 ubuntu ubuntu  27M May  5 04:51 bitcoin-gold-0.17.1-win64.zip
--rw-rw-r-- 1 ubuntu ubuntu 160M May  5 03:01 bitcoin-gold-0.17.1-x86_64-linux-gnu-debug.tar.gz
--rw-rw-r-- 1 ubuntu ubuntu  28M May  5 03:00 bitcoin-gold-0.17.1-x86_64-linux-gnu.tar.gz
+-rw-rw-r-- 1 ubuntu ubuntu 157M May  5 03:11 bitcoin-gold-0.17.3-aarch64-linux-gnu-debug.tar.gz
+-rw-rw-r-- 1 ubuntu ubuntu  27M May  5 03:09 bitcoin-gold-0.17.3-aarch64-linux-gnu.tar.gz
+-rw-rw-r-- 1 ubuntu ubuntu 156M May  5 03:06 bitcoin-gold-0.17.3-arm-linux-gnueabihf-debug.tar.gz
+-rw-rw-r-- 1 ubuntu ubuntu  24M May  5 03:05 bitcoin-gold-0.17.3-arm-linux-gnueabihf.tar.gz
+-rw-rw-r-- 1 ubuntu ubuntu  13M May  6 03:45 bitcoin-gold-0.17.3-osx.dmg
+-rw-rw-r-- 1 ubuntu ubuntu 156M May  5 02:56 bitcoin-gold-0.17.3-i686-pc-linux-gnu-debug.tar.gz
+-rw-rw-r-- 1 ubuntu ubuntu  30M May  5 02:55 bitcoin-gold-0.17.3-i686-pc-linux-gnu.tar.gz
+-rw-rw-r-- 1 ubuntu ubuntu  21M May  5 05:10 bitcoin-gold-0.17.3-osx64.tar.gz
+-rw-rw-r-- 1 ubuntu ubuntu  13M May  5 05:10 bitcoin-gold-0.17.3-osx-unsigned.dmg
+-rw-rw-r-- 1 ubuntu ubuntu 6.0M May  5 02:52 bitcoin-gold-0.17.3.tar.gz
+-rw-rw-r-- 1 ubuntu ubuntu 184M May  5 04:46 bitcoin-gold-0.17.3-win32-debug.zip
+-rw-rw-r-- 1 ubuntu ubuntu  15M May  6 03:45 bitcoin-gold-0.17.3-win32-setup.exe
+-rw-rw-r-- 1 ubuntu ubuntu  15M May  5 04:45 bitcoin-gold-0.17.3-win32-setup-unsigned.exe
+-rw-rw-r-- 1 ubuntu ubuntu  27M May  5 04:45 bitcoin-gold-0.17.3-win32.zip
+-rw-rw-r-- 1 ubuntu ubuntu 189M May  5 04:52 bitcoin-gold-0.17.3-win64-debug.zip
+-rw-rw-r-- 1 ubuntu ubuntu  15M May  6 03:45 bitcoin-gold-0.17.3-win64-setup.exe
+-rw-rw-r-- 1 ubuntu ubuntu  15M May  5 04:51 bitcoin-gold-0.17.3-win64-setup-unsigned.exe
+-rw-rw-r-- 1 ubuntu ubuntu  27M May  5 04:51 bitcoin-gold-0.17.3-win64.zip
+-rw-rw-r-- 1 ubuntu ubuntu 160M May  5 03:01 bitcoin-gold-0.17.3-x86_64-linux-gnu-debug.tar.gz
+-rw-rw-r-- 1 ubuntu ubuntu  28M May  5 03:00 bitcoin-gold-0.17.3-x86_64-linux-gnu.tar.gz
 ```
 
 There should be the updated gitian build receipts in the `gitian.sig` repo. As in step I, you should
