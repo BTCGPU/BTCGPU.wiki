@@ -205,7 +205,7 @@ official repo. You can check the commit of your receipts with `git log`:
 ```sh
 # In ./gitian.sigs
 git log
-# The latest commit should look like "Add 0.17.3 unsigned sigs for h4x3rotab"
+# The latest commit should look like "Add 0.17.3 unsigned sigs for <pgp signer>"
 ```
 
 When confirmed, push the receipts to your own fork of `gitian.sigs` repo:
