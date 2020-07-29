@@ -306,6 +306,15 @@ Try to set the gpg program for git manually:
 git config --global gpg.program gpg
 ```
 
+### Error: "GPG pinentry timeout"
+
+> git "error: gpg: signing failed: No pinentry"
+
+The signing process timed out waiting for you to enter your gpg pin. On many systems, setting the timeout to 0 actually uses a default timeout value. If you can't attend the build, you can increase the timeout as follows:
+
+* find the file `pgp-agent.conf` in your `~/.gnupg` folder (or create it)
+* add the line: `pinentry-timeout 86400` to give yourself 24 hours to respond
+
 ## Troubleshooting on Debian
 
 Thanks to [@tolak](https://github.com/tolak) for the contribution!
