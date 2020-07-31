@@ -11,7 +11,7 @@ Please report bugs using the issue tracker at GitHub:
 How to Upgrade
 ==============
 
-v0.17.3 is a simple drop-in replacement for v0.17.1 or v0.17.2. (If you are upgrading from v0.15.2, there are potentially breaking changes due to some deprecated commands and some changes in the bitcoingold.conf file structure; see v0.17.1 release notes.)
+v0.17.3 is a simple drop-in replacement for v0.17.1 or v0.17.2. (If you are upgrading from v0.15.2, there are potentially breaking changes due to some deprecated commands and some changes in the bitcoingold.conf file structure; see v0.17.1 release notes, including [configuration sections](https://github.com/BTCGPU/BTCGPU/wiki/Release-Notes-v0.17.1#configuration-sections-for-testnet-and-regtest) and ['label' and 'account' APIs for wallet](https://github.com/BTCGPU/BTCGPU/wiki/Release-Notes-v0.17.1#label-and-account-apis-for-wallet).)
 
 For upgrade instructions from prior versions and release notes, please refer to [Release Notes v0.17.1](https://github.com/BTCGPU/BTCGPU/wiki/Release-Notes-v0.17.1).
 
