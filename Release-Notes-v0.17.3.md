@@ -51,7 +51,7 @@ The majority of the time (>60%), a block will be finalized at 9 blocks deep (10 
 Finalization effects: 
 * A node receiving a conflicting chain of blocks from the network will not roll back further than the most recently finalized block, preventing deep chain reorganizations. 
 * Manual changes to the blockchain (via `invalidateblock `and `reconsiderblock`) can still cause rollbacks beyond the finalized block.
-* Finalization is not persistent between node restarts, meaning a newly started node will not finalize any blocks via the rolling checkpoint function for at least 4800 seconds.
+* Finalization is not persistent between node restarts, meaning a newly restarted node will have no finalized block for at least 4800 seconds.
 
 
 RPC changes
