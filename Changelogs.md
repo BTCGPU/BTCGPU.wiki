@@ -1,3 +1,7 @@
+# [v0.17.3](https://github.com/BTCGPU/BTCGPU/releases/tag/v0.17.3)
+
+[Full release notes](https://github.com/BTCGPU/BTCGPU/wiki/Release-Notes-v0.17.3)
+
 # [v0.17.2](https://github.com/BTCGPU/BTCGPU/releases/tag/v0.17.2)
 
 [Full release notes](https://github.com/BTCGPU/BTCGPU/wiki/Release-Notes-v0.17.2)
