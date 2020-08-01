@@ -1,6 +1,6 @@
 Binaries and source code will be available from:
 
-    <https://github.com/BTCGPU/BTCGPU/releases/tag/v0.17.3>
+- <https://github.com/BTCGPU/BTCGPU/releases/tag/v0.17.3>
 
 The primary purpose of this new minor version release is to increase the safety of the BTG blockchain against deep-chain reversions by introducing rolling checkpoint finalization.
 
