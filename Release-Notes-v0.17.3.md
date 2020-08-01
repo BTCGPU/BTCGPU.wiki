@@ -40,7 +40,7 @@ Notable changes
 Rolling Checkpoint Finalization
 -------------------------------
 
-When a new block is validated, the node checks if a prior block is eligible for finalization and will finalize it. Any potential chain reversions which build on top of a block deeper that the last finalized block will be rejected.
+Any chain of blocks which builds on top of a block deeper that the last finalized block will be rejected. Whenever a new block is validated, the node checks if a prior block is eligible for finalization and, if so, it will mark it finalized.
 
 Block Eligibility Requirements: 
 1. depth >= 9 blocks
