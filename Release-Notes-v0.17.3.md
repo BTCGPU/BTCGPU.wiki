@@ -57,7 +57,7 @@ Finalization effects:
 RPC changes
 -----------
 
-### New `getfinalizedblock` RPC
+### New `getfinalizedblockhash` RPC
 
 The new RPC `getfinalizedblock` will report the blockhash of the most recent finalized block. 
 
