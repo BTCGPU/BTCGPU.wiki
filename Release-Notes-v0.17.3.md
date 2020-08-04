@@ -40,7 +40,7 @@ Notable changes
 Rolling Checkpoint Finalization
 -------------------------------
 
-A _finalized_ block is one which the node considers unchangeable. Any chain of blocks which builds on top of a block deeper than the last finalized block will be rejected. Whenever a new block is validated, the node checks if a prior block is eligible for finalization and, if so, it will mark it finalized.
+A _finalized_ block is one which the node considers non-replaceable. Any chain of blocks which builds on top of a block deeper than the last finalized block will be rejected. Whenever a new block is validated, the node checks if a prior block is eligible for finalization and, if so, it will mark it finalized.
 
 Block Eligibility Requirements: 
 1. depth >= 9 blocks
