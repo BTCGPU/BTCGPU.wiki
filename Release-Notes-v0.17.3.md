@@ -46,7 +46,7 @@ Default Block Eligibility Requirements:
 1. depth >= 9 blocks
 1. age >= 4800 seconds (based on the receiving node's timestamp.)
 
-The majority of the time (>60%), a block will be finalized at 9 blocks deep (10 confirmations), but it may be several blocks deeper depending on chain speed at the time.
+The majority of the time (>60%), a block will be finalized at 9 blocks deep (for a transaction, that's 10 confirmations), but it may be several blocks deeper depending on chain speed at the time.
 
 Finalization effects: 
 * A node receiving a conflicting chain of blocks from the network will not roll back further than the most recently finalized block, preventing deep chain reorganizations. 
