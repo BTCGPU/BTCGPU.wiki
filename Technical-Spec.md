@@ -2,6 +2,16 @@ This doc aims to help developers understand the internals of BTG (Bitcoin Gold).
 
 It can also provide useful information for 3rd party library / application integration.
 
+# Update: project web URL compromised; new URL is https://btgofficial.org/
+
+As [posted on the official Twitter/X account](https://x.com/bitcoingold/status/1813044250004635826) account, as of July 15, 2024, Jack Liao stole the domain "bitcoingold.org" and redirected DNS to his own account. At that time, all services hosted behind bitcoingold.org URLs ceased responding.
+
+The new URL is btgofficial.org:
+* officially supported explorer is available at https://explorer.btgofficial.org/
+* ElectrumX servers supporting ElectrumG are at electrumx-eu.btgofficial.org:50002 and electrumx-us.btgofficial.org:50002
+* Github, Twitter, Discord, and Telegram remain the same as posted in the BTCGPU repo's [README.md](https://github.com/BTCGPU/BTCGPU).
+
+
 # Update 2018-08-01: PoW hardfork upgrade
 
 Reference: https://github.com/BTCGPU/BTCGPU/issues/331
